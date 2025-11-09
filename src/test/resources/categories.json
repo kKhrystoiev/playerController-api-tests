@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Product Defects",
+    "matchedStatuses": [
+      "failed"
+    ],
+    "messageRegex": ".*AssertionError.*"
+  },
+  {
+    "name": "Test Defects",
+    "matchedStatuses": [
+      "broken"
+    ],
+    "messageRegex": ".*NullPointerException.*|.*IllegalArgumentException.*"
+  },
+  {
+    "name": "Connection Issues",
+    "matchedStatuses": [
+      "broken"
+    ],
+    "messageRegex": ".*ConnectionException.*|.*TimeoutException.*"
+  },
+  {
+    "name": "Ignored Tests",
+    "matchedStatuses": [
+      "skipped"
+    ]
+  }
+]

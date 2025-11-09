@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Player API Test Suite" parallel="classes" thread-count="3" verbose="1">
+  <listeners>
+    <listener class-name="com.playercontroller.api.base.TestListener"/>
+  </listeners>
+
+  <test name="Player API Tests">
+    <packages>
+      <package name="com.playercontroller.api.tests"/>
+    </packages>
+  </test>
+</suite>
